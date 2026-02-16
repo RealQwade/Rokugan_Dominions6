@@ -1,0 +1,31 @@
+Readme
+
+This README is designed to act as a "Developer’s Manifesto." It explains the why behind the mechanics, ensuring players understand that if a unit feels "generic" or a mechanic feels "frustrating," 
+it is a deliberate choice intended to create a deeper strategic experience.
+
+it focuses on Meaningful Friction and Player Agency. Below are the guiding principles used to build these nations.
+
+The Distinction is in the Approach: By keeping the "base" consistent, we highlight the Fractal Differences. When every clan has a standard Bushi, the fact that the Lion version has #formationfighter 
+and the Crane version has +Defense becomes a massive tactical pivot.
+
+We use the [Family Name] [Role/Title] format (e.g., Hida Defender or Doji Duelist).
+In Rokugan, your family is your function. By using titles instead of generic names, we emphasize that these units are not just "soldiers"; they are members of a specific lineage with centuries of specialized training.
+
+The Philosophy: A unit with 24 Protection is a "Stat-Check." If that was all they had, the mod would be boring.
+The Agency: We introduce The Fatigue Puzzle. The Crab player has the Agency to solve their encumbrance, while the opponent has the Agency to solve the armor through fatigue-play or armor-piercing. We provide the problem; 
+you provide the solution.
+
+The Multi-Level Mages" in this mod represent Generational Genius. A Master Mage isn't just someone who read a book; they are the result of a thousand-year-old lineage (like the Isawa).
+Their power is high, but they are expensive and rare. This creates a "Heroic Story" in every game—a single Shiba Bodyguard's sacrifice to save a generational genius is more memorable than 100 faceless units dying in a field.
+
+The Clan Puzzles (Mechanical Friction)
+Every Clan has been given a specific "Puzzle" that they must solve to achieve victory, how it is solved helps shape the story behind the game.
+
+Final Thought
+This mod is about the Proper application of force. Don't look for the "best" unit; look for the "best" interaction. 
+Whether you are an L5R veteran or a Dominions pro, the friction between these systems is where the story is told.
+
+"Don't just look at the Protection on the Crab. 
+Ask yourself: Why did the Crab player let me see that? Is it a wall, or is it a cage?"
+a "Show of Force" is rarely the "Point of Impact." Or is it?
+

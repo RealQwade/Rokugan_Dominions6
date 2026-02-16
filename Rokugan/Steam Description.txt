@@ -1,0 +1,31 @@
+L5R description:
+
+My Design Philosophy: Meaningful Friction
+Every clan in this mod has been built with a "Broad Goal" but a unique "Approach." I have attempted to avoid "Power Creep" by ensuring that every strength comes with a logical, tactical hurdle. 
+Victory isn't about who has the most stats it is about who better understands the friction between their tools and the enemy’s counters.
+
+Choose Your Clan. Define Your Approach.
+The Crab Clan (The Iron Anvil): Endure the unendurable. Field the heaviest armor in the world and hold the line, but beware the crushing weight of exhaustion.
+
+The Crane Clan (The Exquisite Blade): Master the economy of war. Use your immense wealth and high Defense Values to avoid blows that would shatter others.
+
+The Lion Clan (The Right Hand): The masters of the "Grind." Use tight Formations and fatigue-heavy weaponry to systematically dismantle foes.
+
+The Scorpion Clan (The Underhand): Control the battlefield through sabotage. Deploy clockwork Karakuri puppets and apply debilitating "Weakness" poisons.
+
+The Dragon Clan (The Hidden Flame): Ascetic elites who ignore the mundane, sacred monks close the gap where others fall.
+
+The Phoenix Clan (The Eternal Flame): The pinnacle of magical diversity. Weave massive Communions and utalize elemental tools to solve any problem.
+
+The Unicorn Clan (The Wind of the Plains): High-speed mobility and kiting, Entangle your enemies and strike from the horizon.
+
+The Mantis Clan (The Storm of the Sea): Strategic opportunists. Bypass borders with Sailing and bolster your ranks with Terrain-specific recruits from across the world.
+
+The Spider Clan (The Blight): Evil incarnate. Break the spirit of the Empire. Rend... Slaughter... Devour your enemies! There is no other way to survive. You cannot escape your hunger. 
+
+Key Features:
+Asymmetric Warfare: No two clans play the same. Every matchup is a puzzle of positioning, fatigue management, player agency, deception, and magical counters.
+the goal isn't just to out-buff the enemy it is to force them to fight a war they aren't equipped for.
+Each clan has a Broad Goal but a highly specific approach. When two clans want the same province, for different reasons, the way they fight for it creates a different tactical shape.
+
+
